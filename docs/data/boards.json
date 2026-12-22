@@ -72,7 +72,7 @@
         "turnover": 1034447136.0,
         "float_cap": 10669040000.0,
         "turnover_rate": 9.881789207458496,
-        "seal_amount": 6629454.0,
+        "seal_amount": 28597822.0,
         "first_seal": "093727",
         "last_seal": "130212",
         "break_times": 2,
@@ -90,7 +90,7 @@
         "turnover": 885614608.0,
         "float_cap": 5153430000.0,
         "turnover_rate": 17.65807342529297,
-        "seal_amount": 2050446.0,
+        "seal_amount": 34158318.0,
         "first_seal": "111848",
         "last_seal": "131830",
         "break_times": 8,
@@ -108,10 +108,10 @@
         "turnover": 711615008.0,
         "float_cap": 11975758365.0,
         "turnover_rate": 6.015704154968262,
-        "seal_amount": 497930.0,
+        "seal_amount": 6736700.0,
         "first_seal": "092502",
-        "last_seal": "145632",
-        "break_times": 6,
+        "last_seal": "150000",
+        "break_times": 7,
         "industry": "计算机设",
         "eastmoney_url": "https://quote.eastmoney.com/sh605118.html",
         "ths_url": "https://stockpage.10jqka.com.cn/605118/",
@@ -126,7 +126,7 @@
         "turnover": 372243792.0,
         "float_cap": 4852494648.66,
         "turnover_rate": 7.8857645988464355,
-        "seal_amount": 3332947.0,
+        "seal_amount": 32782443.0,
         "first_seal": "100313",
         "last_seal": "133307",
         "break_times": 1,
@@ -144,7 +144,7 @@
         "turnover": 303421232.0,
         "float_cap": 1216383762.72,
         "turnover_rate": 26.42690658569336,
-        "seal_amount": 1242936.0,
+        "seal_amount": 64565261.0,
         "first_seal": "143416",
         "last_seal": "143510",
         "break_times": 1,
@@ -227,5 +227,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-22T07:18:43.057182+00:00"
+  "updated_at": "2026-12-22T15:07:31.868551+00:00"
 }
