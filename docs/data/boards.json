@@ -52,7 +52,7 @@
         "turnover": 507796016.0,
         "float_cap": 4547407900.0,
         "turnover_rate": 11.552865982055664,
-        "seal_amount": 3303520.0,
+        "seal_amount": 32591571.0,
         "first_seal": "093533",
         "last_seal": "095724",
         "break_times": 4,
@@ -90,7 +90,7 @@
         "turnover": 335216672.0,
         "float_cap": 3863283003.1800003,
         "turnover_rate": 8.790245056152344,
-        "seal_amount": 7664661.0,
+        "seal_amount": 47372187.0,
         "first_seal": "093202",
         "last_seal": "093202",
         "break_times": 0,
@@ -126,7 +126,7 @@
         "turnover": 250995289.0,
         "float_cap": 3587975134.11,
         "turnover_rate": 7.407960891723633,
-        "seal_amount": 3283416.0,
+        "seal_amount": 80186355.0,
         "first_seal": "141344",
         "last_seal": "141344",
         "break_times": 0,
@@ -137,5 +137,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-25T07:24:58.998826+00:00"
+  "updated_at": "2026-12-25T14:59:56.967261+00:00"
 }
